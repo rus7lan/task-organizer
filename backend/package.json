@@ -1,0 +1,16 @@
+{
+  "name": "task-organizer-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express backend for the Task Organizer application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
